@@ -1,0 +1,170 @@
+- title: Whisper Small — Nepali
+  category: speech
+  description: Whisper Small (244M parameters), fine-tuned on OpenSLR 54 for Nepali speech recognition.
+  featured: true
+  links:
+  - label: Model
+    url: https://huggingface.co/Dragneel/whisper-small-nepali
+  - label: OpenSLR checkpoint
+    url: https://huggingface.co/Dragneel/whisper-small-nepali-openslr
+- title: Whisper Medium — Nepali
+  category: speech
+  description: Whisper Medium (769M parameters), fine-tuned on OpenSLR 54 for Nepali transcription.
+  featured: true
+  links:
+  - label: Model
+    url: https://huggingface.co/Dragneel/whisper-medium-nepali-openslr
+- title: Whisper Large-v3 — Nepali
+  category: speech
+  description: Whisper Large-v3 (1.55B parameters), fine-tuned on OpenSLR 54 for Nepali speech recognition.
+  featured: true
+  links:
+  - label: Model
+    url: https://huggingface.co/Dragneel/whisper-large-v3-nepali-openslr
+- title: Whisper Medium — CTranslate2
+  category: speech
+  description: An INT8 conversion of the Nepali medium model for inference with faster-whisper or CTranslate2.
+  featured: false
+  links:
+  - label: Model
+    url: https://huggingface.co/Dragneel/whisper-medium-nepali-openslr-ct2
+  - label: Demo
+    url: https://huggingface.co/spaces/Dragneel/Whispher-Medium-Nepali-CT2
+- title: Nepali VITS text to speech
+  category: speech
+  description: Single-speaker Nepali speech synthesis trained from scratch on OpenSLR 43. The model card recommends
+    the 100k-step checkpoint.
+  featured: true
+  links:
+  - label: Model
+    url: https://huggingface.co/Dragneel/nepali-vits-tts
+  - label: Demo
+    url: https://huggingface.co/spaces/Dragneel/nepali-tts
+- title: Nepali VITS2 — experimental
+  category: speech
+  description: A 54k-step VITS2 comparison checkpoint on OpenSLR 43. The model card recommends VITS1 for inference
+    on this dataset.
+  featured: false
+  links:
+  - label: Model
+    url: https://huggingface.co/Dragneel/nepali-vits2-tts
+  - label: Demo
+    url: https://huggingface.co/spaces/Dragneel/nepali-tts
+- title: Llama Flutter
+  category: mobile
+  description: A Flutter plugin for running GGUF models on Android through llama.cpp, with token streaming and Vulkan
+    support on compatible devices.
+  featured: true
+  links:
+  - label: Code
+    url: https://github.com/dragneel2074/Llama-Flutter
+  - label: Package
+    url: https://pub.dev/packages/llama_flutter_android
+- title: Write4Me
+  category: mobile
+  description: A Flutter writing assistant with online and offline language models, document retrieval, OCR, and
+    image generation.
+  featured: true
+  links:
+  - label: Code
+    url: https://github.com/dragneel2074/Write4me
+- title: Advanced RAG
+  category: retrieval
+  description: Document and image question answering with EasyOCR, Chroma, Ollama, MongoDB chat history, and Neo4j
+    categorization.
+  featured: false
+  links:
+  - label: Code
+    url: https://github.com/dragneel2074/Advanced-RAG-System
+- title: Document chatbot
+  category: retrieval
+  description: A command-line document chatbot using LlamaIndex, Hugging Face embeddings, Gemini, and an in-memory
+    Qdrant database.
+  featured: false
+  links:
+  - label: Code
+    url: https://github.com/dragneel2074/RAG_LlamaIndex_Qdrant
+- title: Recipe question answering
+  category: retrieval
+  description: Recipe retrieval with sentence embeddings and FAISS, answers from Ollama, and a Jina web search fallback.
+  featured: false
+  links:
+  - label: Code
+    url: https://github.com/dragneel2074/ollama-web-search
+- title: Chat with a PDF
+  category: retrieval
+  description: A basic document RAG project using LangChain, LlamaIndex, and the Gemini API.
+  featured: false
+  links:
+  - label: Code
+    url: https://github.com/dragneel2074/Chat_with_pdf_using_gemini_api
+- title: Chat with a website
+  category: retrieval
+  description: Ask questions about retrieved website content using LangChain.
+  featured: false
+  links:
+  - label: Code
+    url: https://github.com/dragneel2074/Chat-With-Website-Using-Langchain
+  - label: Article
+    url: https://kickerai.com/chat-with-your-website-using-langchain/
+- title: Web novel search and recommendations
+  category: retrieval
+  description: A sentence-embedding and FAISS recommendation experiment served through FastAPI, with a Hugging Face
+    demo.
+  featured: false
+  links:
+  - label: Space
+    url: https://huggingface.co/spaces/Dragneel/webnovel-recommend
+  - label: Project notes
+    url: /portfolio/portfolio-3/
+- title: Novel Recommender
+  category: retrieval
+  description: A separate Flask content-based recommender for similar novels, with a random recommendation option.
+  featured: false
+  links:
+  - label: Code
+    url: https://github.com/dragneel2074/novel_recom
+- title: Nepali article title generator
+  category: language
+  description: mBART fine-tuned to generate concise titles for Nepali articles using the Nepali summarization dataset.
+  featured: false
+  links:
+  - label: Model
+    url: https://huggingface.co/Dragneel/nepali-article-title-generator
+- title: Nepali summarization — mBART
+  category: language
+  description: Fine-tuning mBART for Nepali article summarization.
+  featured: false
+  links:
+  - label: Model
+    url: https://huggingface.co/Dragneel/Nepali-Text-Summarizer-mBart
+  - label: Notes
+    url: /portfolio/portfolio-1/
+- title: Nepali summarization — Phi-3
+  category: language
+  description: A Phi-3 Mini checkpoint for Nepali summarization, fine-tuned with Unsloth.
+  featured: false
+  links:
+  - label: Model
+    url: https://huggingface.co/Dragneel/Phi-3-mini-Nepali-Text-Summarization-f16
+  - label: Notes
+    url: /portfolio/portfolio-4/
+- title: Support ticket classification
+  category: language
+  description: DistilBERT classifiers for billing questions, feature requests, general inquiries, and technical
+    issues.
+  featured: false
+  links:
+  - label: v1 model
+    url: https://huggingface.co/Dragneel/ticket-classification-v1
+  - label: Earlier model
+    url: https://huggingface.co/Dragneel/Ticket-classification-model
+- title: Nepali sentiment analysis
+  category: language
+  description: A Streamlit application for classifying sentiment in Nepali text.
+  featured: false
+  links:
+  - label: Code
+    url: https://github.com/dragneel2074/Nepali-langugage-Sentiment-Analysis
+  - label: Notes
+    url: /portfolio/portfolio-5/

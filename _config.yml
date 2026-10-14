@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Prasant's Homepage"
+title                    : "Prasant Bagale"
 title_separator          : "-"
 name                     : &name "Prasant Bagale"
-description              : &description "personal description"
+description              : &description "AI/ML engineer building Nepali speech and language models, mobile LLMs, and practical AI applications."
 url                      : https://dragneel2074.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "dragneel2074/dragneel2074.github.io"
@@ -102,7 +102,8 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : "/prasant-bagale/"
+  linkedin         : "prasant-bagale"
+  huggingface      : "Dragneel"
   orcid            : 
   pinterest        :
   soundcloud       :
@@ -135,6 +136,8 @@ exclude:
   - Gruntfile.js
   - LICENSE
   - README
+  - PORTFOLIO.md
+  - PROJECT_REVIEW.md
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins
@@ -255,7 +258,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Kathmandu
 
 
 # Plugins

@@ -1,0 +1,141 @@
+- id: models
+  title: Hugging Face models
+  entries:
+  - name: Phi-3-mini-Nepali-Text-Summarization-f16
+    url: https://huggingface.co/Dragneel/Phi-3-mini-Nepali-Text-Summarization-f16
+    description: Phi-3 Mini fine-tuned for Nepali summarization with Unsloth.
+  - name: Nepali-Text-Summarizer-mBart
+    url: https://huggingface.co/Dragneel/Nepali-Text-Summarizer-mBart
+    description: mBART fine-tuned for Nepali summarization.
+  - name: Mywhisper-small-nepali
+    url: https://huggingface.co/Dragneel/Mywhisper-small-nepali
+    description: Earlier Nepali Whisper Small checkpoint; no model card available.
+  - name: whisper-small-nepali
+    url: https://huggingface.co/Dragneel/whisper-small-nepali
+    description: Whisper Small (244M) fine-tuned on OpenSLR 54.
+  - name: nepali-article-title-generator
+    url: https://huggingface.co/Dragneel/nepali-article-title-generator
+    description: mBART fine-tuned for Nepali article title generation.
+  - name: Ticket-classification-model
+    url: https://huggingface.co/Dragneel/Ticket-classification-model
+    description: DistilBERT customer-support ticket classifier.
+  - name: ticket-classification-v1
+    url: https://huggingface.co/Dragneel/ticket-classification-v1
+    description: DistilBERT ticket classifier for four support categories.
+  - name: whisper-small-nepali-openslr
+    url: https://huggingface.co/Dragneel/whisper-small-nepali-openslr
+    description: A separately published Whisper Small OpenSLR checkpoint.
+  - name: whisper-medium-nepali-openslr
+    url: https://huggingface.co/Dragneel/whisper-medium-nepali-openslr
+    description: Whisper Medium (769M) fine-tuned on OpenSLR 54.
+  - name: whisper-large-v3-nepali-openslr
+    url: https://huggingface.co/Dragneel/whisper-large-v3-nepali-openslr
+    description: Whisper Large-v3 (1.55B) fine-tuned on OpenSLR 54.
+  - name: whisper-medium-nepali-openslr-ct2
+    url: https://huggingface.co/Dragneel/whisper-medium-nepali-openslr-ct2
+    description: INT8 CTranslate2 conversion for faster-whisper inference.
+  - name: nepali-vits-tts
+    url: https://huggingface.co/Dragneel/nepali-vits-tts
+    description: Nepali VITS synthesis trained on OpenSLR 43; 100k-step checkpoint recommended.
+  - name: nepali-vits2-tts
+    url: https://huggingface.co/Dragneel/nepali-vits2-tts
+    description: Experimental 54k-step Nepali VITS2 comparison checkpoint.
+- id: spaces
+  title: Hugging Face Spaces
+  entries:
+  - name: Recon
+    url: https://huggingface.co/spaces/Dragneel/Recon
+    description: Streamlit novel recommendation interface.
+  - name: webnovel-recommend
+    url: https://huggingface.co/spaces/Dragneel/webnovel-recommend
+    description: Web novel recommendation demo.
+  - name: TinyLlama
+    url: https://huggingface.co/spaces/Dragneel/TinyLlama
+    description: FastAPI language-model API with question and streaming endpoints.
+  - name: qwen_space
+    url: https://huggingface.co/spaces/Dragneel/qwen_space
+    description: Qwen 2.5 chat interface using an Ollama backend.
+  - name: loca-misc
+    url: https://huggingface.co/spaces/Dragneel/loca-misc
+    description: Gradio message reporting interface.
+  - name: Local_Files
+    url: https://huggingface.co/spaces/Dragneel/Local_Files
+    description: FastAPI service for creating, reading, editing, and deleting JSON files.
+  - name: Whispher-Medium-Nepali-CT2
+    url: https://huggingface.co/spaces/Dragneel/Whispher-Medium-Nepali-CT2
+    description: Nepali Whisper Medium transcription demo with microphone and file input.
+  - name: nepali-tts
+    url: https://huggingface.co/spaces/Dragneel/nepali-tts
+    description: Nepali VITS and experimental VITS2 speech synthesis demo.
+- id: github
+  title: GitHub repositories
+  entries:
+  - name: dragneel2074
+    url: https://github.com/dragneel2074/dragneel2074
+    description: GitHub profile README.
+  - name: Write4me
+    url: https://github.com/dragneel2074/Write4me
+    description: Flutter writing assistant with local and cloud models, document retrieval, OCR, and image generation.
+  - name: css-selectors
+    url: https://github.com/dragneel2074/css-selectors
+    description: Python scraper, CSS selector configuration, and novel/manga trend data.
+  - name: Llama-Flutter
+    url: https://github.com/dragneel2074/Llama-Flutter
+    description: Android Flutter plugin for GGUF inference through llama.cpp.
+  - name: login_logout_app
+    url: https://github.com/dragneel2074/login_logout_app
+    description: Flutter login and registration screens; repository has a starter README.
+  - name: dragneel2074.github.io
+    url: https://github.com/dragneel2074/dragneel2074.github.io
+    description: This portfolio website, built with Jekyll.
+  - name: gibl_hackathon
+    url: https://github.com/dragneel2074/gibl_hackathon
+    description: Empty repository at review time.
+  - name: ollama-web-search
+    url: https://github.com/dragneel2074/ollama-web-search
+    description: Recipe question answering with FAISS, Ollama, and Jina web search.
+  - name: Advanced-RAG-System
+    url: https://github.com/dragneel2074/Advanced-RAG-System
+    description: Document RAG with OCR, Chroma, Ollama, MongoDB, and Neo4j.
+  - name: flask-app
+    url: https://github.com/dragneel2074/flask-app
+    description: A demonstration website proxy built with Flask.
+  - name: Web-Novels-Dataset
+    url: https://github.com/dragneel2074/Web-Novels-Dataset
+    description: Web novel data scraped from multiple novel websites.
+  - name: Generatepress-Webnovel-Theme
+    url: https://github.com/dragneel2074/Generatepress-Webnovel-Theme
+    description: Empty repository at review time; description proposes a web novel theme.
+  - name: Deploy-TinyLlama
+    url: https://github.com/dragneel2074/Deploy-TinyLlama
+    description: Empty repository at review time.
+  - name: RAG_LlamaIndex_Qdrant
+    url: https://github.com/dragneel2074/RAG_LlamaIndex_Qdrant
+    description: CLI document chatbot with LlamaIndex, Gemini, and in-memory Qdrant.
+  - name: bloc_app_test
+    url: https://github.com/dragneel2074/bloc_app_test
+    description: Flutter connectivity-state experiment using BLoC.
+  - name: keyword-extraction
+    url: https://github.com/dragneel2074/keyword-extraction
+    description: Keyword extraction repository; no README.
+  - name: Chat_with_pdf_using_gemini_api
+    url: https://github.com/dragneel2074/Chat_with_pdf_using_gemini_api
+    description: Basic PDF RAG with Gemini, LangChain, and LlamaIndex.
+  - name: Chat-With-Website-Using-Langchain
+    url: https://github.com/dragneel2074/Chat-With-Website-Using-Langchain
+    description: Website content question answering with LangChain.
+  - name: Nepali-langugage-Sentiment-Analysis
+    url: https://github.com/dragneel2074/Nepali-langugage-Sentiment-Analysis
+    description: Streamlit Nepali sentiment classification app.
+  - name: sentiment-analysis-reddit-novel
+    url: https://github.com/dragneel2074/sentiment-analysis-reddit-novel
+    description: Reddit novel sentiment experiment; README has a screenshot only.
+  - name: novel_recom
+    url: https://github.com/dragneel2074/novel_recom
+    description: Flask content-based novel recommender.
+  - name: search_apilist
+    url: https://github.com/dragneel2074/search_apilist
+    description: Flutter API search project; README is a starter template.
+  - name: weather_app_bloc
+    url: https://github.com/dragneel2074/weather_app_bloc
+    description: Flutter weather app with BLoC state management; starter README.

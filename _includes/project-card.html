@@ -1,0 +1,5 @@
+<article class="work-card">
+  <h3>{{ include.project.title | escape }}</h3>
+  <p>{{ include.project.description | escape }}</p>
+  <div class="work-card__links">{% for link in include.project.links %}<a href="{% if link.url contains '://' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.label | escape }}<span class="visually-hidden">: {{ include.project.title | escape }}</span> <span aria-hidden="true">↗</span></a>{% endfor %}</div>
+</article>

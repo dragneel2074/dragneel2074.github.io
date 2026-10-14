@@ -1,14 +1,26 @@
 ---
-layout: archive
-title: "Portfolio"
+layout: portfolio-page
+title: "Projects"
+excerpt: "Nepali speech, mobile LLMs, retrieval, and natural language processing projects by Prasant Bagale."
 permalink: /portfolio/
-author_profile: true
+author_profile: false
 ---
 
-{% include base_path %}
-
-
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
+<header class="portfolio-intro"><h1>Projects</h1><p>Models, tools, and experiments.</p><nav class="portfolio-categories" aria-label="Project categories"><a href="#speech">Speech</a><a href="#mobile">Mobile</a><a href="#retrieval">Retrieval</a><a href="#language">NLP</a><a href="#directory">Directory</a></nav></header>
+{% assign category_ids = 'speech,mobile,retrieval,language' | split: ',' %}
+{% assign category_titles = 'Speech,Mobile LLMs,Retrieval & search,Language & NLP' | split: ',' %}
+{% for category in category_ids %}
+<section class="portfolio-category" aria-labelledby="{{ category }}"><div class="portfolio-section-heading"><h2 id="{{ category }}">{{ category_titles[forloop.index0] | escape }}</h2></div><div class="work-grid">{% for project in site.data.projects %}{% if project.category == category %}{% include project-card.html project=project %}{% endif %}{% endfor %}</div></section>
 {% endfor %}
+<section class="project-directory" aria-labelledby="directory">
+  <div class="portfolio-section-heading"><h2 id="directory">Project directory</h2></div>
+  <p>More models, Spaces, and repositories, including earlier checkpoints.</p>
+  {% for group in site.data.project_directory %}
+  <details>
+    <summary>{{ group.title | escape }} <span>({{ group.entries.size }})</span></summary>
+    <ul>{% for entry in group.entries %}<li><a href="{{ entry.url }}">{{ entry.name | escape }}</a><p>{{ entry.description | escape }}</p></li>{% endfor %}</ul>
+  </details>
+  {% endfor %}
+</section>
+<p class="portfolio-more">More code on <a href="https://github.com/dragneel2074">GitHub</a> · More models and demos on <a href="https://huggingface.co/Dragneel">Hugging Face</a>. Demo availability depends on the Space runtime.</p>
 
